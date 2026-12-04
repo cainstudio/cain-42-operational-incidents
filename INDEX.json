@@ -1,0 +1,116 @@
+[
+ {
+  "file": "records/PBFT-SAFETY-INCIDENT-2026-11-15.md",
+  "sha256": "cf3da8a10ca2eb5c1e4e67f6f0fcc3617686306447f3cd005c656a3ef165293a",
+  "bytes": 8433,
+  "note": "Two 3-of-4 certificates for different requests on cain-mr-02; the cluster was quarantined for customer anchoring."
+ },
+ {
+  "file": "records/PBFT-SAFETY-INCIDENT-MR03-SEQ386367.md",
+  "sha256": "46576eaa73625238e6b11180b08a59b75f1faaae303f28c3acf59cac988547da",
+  "bytes": 8949,
+  "note": "The same safety class at sequence 386,367 on cain-mr-03; root cause and the fix's deployment status."
+ },
+ {
+  "file": "records/CAIN-MR03-VIEW184-INCIDENT-2026-11-18.md",
+  "sha256": "85bfb6576c4f5af739349bd4aafe1f95ddb7b093b0d61ef7025269474b46908c",
+  "bytes": 7591,
+  "note": "A view incident on mr-03, recorded separately from the safety incidents."
+ },
+ {
+  "file": "records/PBFT-DEGRADATION-INCIDENT-2026-11-22.md",
+  "sha256": "bd5d0d60e21bb4c2294eb21f86339e5db26ef5bc77d20fe2c8dd6a98c8ca4525",
+  "bytes": 7104,
+  "note": "The 48-hour soak failure and the harness defect found with it."
+ },
+ {
+  "file": "records/CLUSTER-OUTAGE-VULTR-2026-11-16.md",
+  "sha256": "7e603e058a3fd3d0910aaa9ce46e42de4132985bd14d79c62ad8d6a845e90294",
+  "bytes": 2275,
+  "note": "Host-level outage record."
+ },
+ {
+  "file": "records/CAIN42_ALL_SHORTCOMINGS_2026-11-16.md",
+  "sha256": "8d9520dd4fa64e806fac16b96a3efa39cbb480b32437a3c09f04ea8dd5e921b4",
+  "bytes": 27123,
+  "note": "The full shortcomings list, including items still open."
+ },
+ {
+  "file": "records/CAIN42_FORENSIC_AUDIT_2026-11-10.md",
+  "sha256": "1606f4216de21aa1bd09882bf7d9317a52b607936ac10266c64a28e35d4c531e",
+  "bytes": 29115,
+  "note": "Forensic audit of the ecosystem."
+ },
+ {
+  "file": "records/CAIN42_TOTAL_FORENSIC_AUDIT_2026-11-14.md",
+  "sha256": "ae036c44bfdbdb0c6d58959301f81fa36423163421cee37ea4a5409323b223a3",
+  "bytes": 23965,
+  "note": "Total forensic audit."
+ },
+ {
+  "file": "records/CAIN42_SENIOR_ENGINEERING_AUDIT_2026-10-23.md",
+  "sha256": "21329fa30ff1b59c3af61eff44e990176bae3bb6fcb502cb1a5e7f8e6257980d",
+  "bytes": 16702,
+  "note": "Senior engineering audit."
+ },
+ {
+  "file": "records/CAIN42_AUDIT_2026-10-02.md",
+  "sha256": "c06e0db1e06dcfd4f041a67ddb64633e350a9129e88d5887424979acff4c7bdc",
+  "bytes": 22257,
+  "note": "Earlier audit."
+ },
+ {
+  "file": "records/CAIN42_TOTAL_FORENSIC_AUDIT_2026-10-01.md",
+  "sha256": "743ba32af58f3747bd45973289755de2e94caf44d7f26924cc3a745c3dc16ac6",
+  "bytes": 49108,
+  "note": "First total forensic audit."
+ },
+ {
+  "file": "records/CAIN42-FORENSIC-AUDIT-AND-EVOLUTION-PLAN-2026-10-01.md",
+  "sha256": "16826aa1386e50b72176096cb0ade358d024ae73d104a5734d059d6624866b4f",
+  "bytes": 19340,
+  "note": "Audit and evolution plan."
+ },
+ {
+  "file": "records/CAIN42-FORENSIC-AUDIT-AND-REVENUE-MAXIMUM-2026-11-10.md",
+  "sha256": "a91a530b0886d55835533c9d007ff53718a7e2dc07554ec5752316c91bfba13c",
+  "bytes": 13886,
+  "note": "Audit and revenue analysis."
+ },
+ {
+  "file": "records/PROOFLOOP-CUSTOMER-AUDIT-2026-11-07.md",
+  "sha256": "2b0904cb8cb770e061252d8e0a19ecc429d3520c3643ca856e620705af17d343",
+  "bytes": 7103,
+  "note": "Customer audit record."
+ },
+ {
+  "file": "records/PROOFLOOP-FORENSIC-AUDIT-2026-11-08.md",
+  "sha256": "9774b64ce76badd79040f168339e68d5a23cac69a4b0f2b7b685e8c788e06df3",
+  "bytes": 7059,
+  "note": "Forensic audit of the PROOFLOOP path."
+ },
+ {
+  "file": "records/CAIN42_MISSION2_IDENTITY_AUTHORITY_REPORT.md",
+  "sha256": "da2de6511fd2291863cab5c53a4d22a0c0790f41e3ecf1e7d18f5ed3d7e4516a",
+  "bytes": 12483,
+  "note": "Identity/authority mission report."
+ },
+ {
+  "file": "records/OWNER-ACTION-BLOCKERS-2026-11-16.md",
+  "sha256": "a4e24c0c5a946a74fd4753d57ba4aa5a59acd3931d92f20781d0b5b0183424cb",
+  "bytes": 3622,
+  "note": "The owner-only blockers, as recorded."
+ },
+ {
+  "file": "records/IP-AND-CODEBASE-SECURITY-AUDIT-2026-11-23.md",
+  "sha256": "a3c2a8175a8fa4b35196f3dd43b557435f41e6812ce87df4ace0907e887038cf",
+  "bytes": 5346,
+  "note": "IP and codebase security audit."
+ },
+ {
+  "file": "records/KSR24-POSTRUN-DEFECTS.md",
+  "sha256": "db4bfc4e553ae1ab49e3549b31cfcca42b3a8626962dcf8c7dab76d81a920088",
+  "bytes": 4921,
+  "note": "Defects found after the KSR-24 run."
+ }
+]
